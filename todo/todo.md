@@ -7,3 +7,5 @@
 - [ ] marcel wegen alpakka anrufen  added:2026-05-09
 - [ ] rasieren  added:2026-05-09
 - [ ] alle papiere machen und postkasten  added:2026-05-09  due:2026-05-10
+- [ ] james fertig machen  added:2026-05-09
+- [ ] ai-tutor bauen der aufgaben korrigiert  added:2026-05-09  @longterm

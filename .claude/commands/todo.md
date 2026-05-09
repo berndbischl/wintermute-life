@@ -23,11 +23,12 @@ Dispatch on the input:
 
 ### No arguments → show
 
-Read `todo/todo.md` and display open items grouped:
+Read `todo/todo.md` and display open items grouped (in this order):
 - **Overdue** — `due:` date is before today
 - **Today** — `due:` date is today
 - **This week** — `due:` date within the next 7 days (excluding today)
-- **Someday** — no `due:` tag
+- **Someday** — no `due:` tag and no `@longterm` tag
+- **Longterm** — has the `@longterm` tag (wishlist / horizon items)
 
 Within each group, preserve file order (oldest first). Show each item with
 its tags intact. If the file is missing or empty, say so plainly — do not
@@ -61,6 +62,9 @@ Before writing:
   "tomorrow", "next week", "May 20", "today"), convert it to an absolute
   `due:YYYY-MM-DD` tag using today's date as the anchor.
 - If a project is obvious from context, add `@project`. Otherwise omit it.
+- If the input starts with a horizon prefix (`longterm:`, `longerm:`,
+  `someday:`, case-insensitive, optional whitespace), strip the prefix from
+  the text and add the `@longterm` tag.
 - Strip the natural-language date/project mention from the text once it's
   encoded as a tag, so the line stays clean.
 - **Tag order on the line:** text, then `added:`, then `due:` (if any),

@@ -120,8 +120,12 @@ Flat markdown checklist. One item per line.
 |---------------------|----------|------------------------------------------------------|
 | `added:YYYY-MM-DD`  | yes      | date the item was added (set automatically on add)   |
 | `due:YYYY-MM-DD`    | no       | absolute due date                                    |
-| `@project`          | no       | project / context label                              |
+| `@longterm`         | no       | reserved: wishlist / horizon item, gets its own group in show |
+| `@<project>`        | no       | any other `@`-tag is a free-form project label        |
 | `src:<ref>`         | no       | back-reference (e.g. `src:gmail/<thread-id>`)        |
+
+`@longterm` is auto-added when input to `/todo add` starts with a horizon
+prefix (`longterm:`, `longerm:`, `someday:`, case-insensitive).
 
 **Tag order on the line:** text, then `added:`, then `due:`, then
 `@project`, then `src:`. Two spaces between text and the first tag;
