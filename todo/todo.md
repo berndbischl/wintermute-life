@@ -1,0 +1,9 @@
+- [ ] clean 4 floors  added:2026-05-09  due:2026-05-09
+- [ ] glas wegbringen  added:2026-05-09
+- [ ] grammarly kündigen und geld bekommen  added:2026-05-09
+- [ ] finanztool bauen  added:2026-05-09
+- [ ] mbo paper machen  added:2026-05-09
+- [ ] fragen für marcel und im chat mal antworten  added:2026-05-09
+- [ ] marcel wegen alpakka anrufen  added:2026-05-09
+- [ ] rasieren  added:2026-05-09
+- [ ] alle papiere machen und postkasten  added:2026-05-09  due:2026-05-10
