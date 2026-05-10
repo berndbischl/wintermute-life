@@ -12,3 +12,4 @@
 - [ ] obsidian in wintermute rein, abfragen was MAs nutzen, context-anchor skill dann weg  added:2026-05-09
 - [ ] lukas.md aufräumen  added:2026-05-09  due:2026-05-09
 - [ ] create some way to organize github repos via name and overview and claude  added:2026-05-10
+- [ ] 10 finger tippen lernen  added:2026-05-10
