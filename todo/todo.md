@@ -9,3 +9,6 @@
 - [ ] alle papiere machen und postkasten  added:2026-05-09  due:2026-05-10
 - [ ] james fertig machen  added:2026-05-09
 - [ ] ai-tutor bauen der aufgaben korrigiert  added:2026-05-09  @longterm
+- [ ] obsidian in wintermute rein, abfragen was MAs nutzen, context-anchor skill dann weg  added:2026-05-09
+- [ ] lukas.md aufräumen  added:2026-05-09  due:2026-05-09
+- [ ] create some way to organize github repos via name and overview and claude  added:2026-05-10
