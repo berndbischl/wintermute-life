@@ -1,5 +1,8 @@
 bo_stuff
 FG_AutoML
+gambo
+gamsep
+leetcode
 notes-ml
 paper_2026_rush -- branch bb_rewrite
 paradox -- branch allowsubset
