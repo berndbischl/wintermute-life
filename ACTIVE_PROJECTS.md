@@ -1,9 +1,12 @@
+AutoML MOOC
+bbotk - ls branch
 bo_stuff
 FG_AutoML
 gambo
 gamsep
 leetcode
 notes-ml
+math-booklet
 paper_2026_rush -- branch bb_rewrite
 paradox -- branch allowsubset
 rchelpers
@@ -22,7 +25,7 @@ slds-tools
 torch-eds --> wo soll es hin?
 website
 wintermute
-xplaineff
+xplaineff -- auch der branch pdp_factor
 
 ------
 
