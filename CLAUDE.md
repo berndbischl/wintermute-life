@@ -6,13 +6,9 @@ servers.
 
 ## Where to look first
 
-- **`PLAN.md`** — current roadmap, build order, open questions, decisions log.
-  Read this first when planning new work or picking up where we left off.
 - **`ARCHITECTURE.md`** — directory layout, file formats (incl. `todo/todo.md`
   spec), MCP dependencies, data flow between tools. Read before changing
   structure or adding a tool.
-- **`README.md`** — human-facing orientation; OK to skip if you've already
-  read the two above.
 
 ## Conventions
 

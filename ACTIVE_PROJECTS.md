@@ -5,6 +5,7 @@ FG_AutoML
 gambo
 gamsep
 leetcode
+libcmaesr
 notes-ml
 math-booklet
 paper_2026_rush -- branch bb_rewrite
